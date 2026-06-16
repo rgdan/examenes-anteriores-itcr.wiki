@@ -12,7 +12,7 @@ Este repositorio aloja y publica una página web estática con exámenes anterio
 ## ¿Cómo contribuir?
 
 ¡Tu ayuda es muy valiosa para mantener este repositorio actualizado! Si tienes exámenes anteriores que deseas compartir o deseas corregir/actualizar metadatos, consulta nuestra guía completa de contribución:
-**[Guía de Contribución](https://github.com/rgdan/examenes-anteriores-itcr/wiki/Como-contribuir)**
+**[Guía de Contribución](https://github.com/rgdan/examenes-anteriores-itcr/wiki/Cómo-contribuir)**
 
 > [!IMPORTANT]
 > **Nota importante para las contribuciones:**
