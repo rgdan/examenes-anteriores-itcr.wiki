@@ -46,10 +46,10 @@ node scripts/generate-index.js
 - La fuente oficial de la información sigue siendo `rgdan/examenes-anteriores-itcr-archivos`; este repositorio utiliza una copia local a modo de captura (*snapshot*) de la carpeta `exams/` para propósitos de compilación y pruebas.
 
 ### Levantar Servidor Local
-Por ejemplo, puede utilizar Python para levantar el entorno:
+Por ejemplo, puede utilizar npx para levantar el entorno:
 
 ```bash
-python3 -m http.server 8000
+npx serve .
 ```
 
 Abra el sitio en su navegador:
