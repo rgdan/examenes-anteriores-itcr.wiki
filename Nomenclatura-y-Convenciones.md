@@ -41,12 +41,14 @@ El nombre de cada archivo PDF debe seguir estrictamente este patrón:
 | **ANO** | Año de 4 dígitos | `2024`, `2025`, etc. |
 | **TIPO_DOC** | Naturaleza del documento | `E` (Enunciado), `S` (Solución) |
 | **EXTRA** | Parámetro opcional | `_E` (Examen Extraordinario) |
+| **EXTRA** | Parámetro opcional | `V2`, `V3`, etc. (Variaciones del examen) |
 
 **Ejemplos:**
 - `exams/matematica/calculo_diferencial_e_integral/P1_IS_2026_E.pdf`
 - `exams/matematica/calculo_diferencial_e_integral/RP_IIS_2026_S.pdf`
 - `exams/fisica/fisica_1/S_IS_2026_E.pdf`
 - `exams/matematica/calculo_y_algebra_lineal/P1_IS_2026_E_E.pdf`
+- `exams/matematica/matematica_general/P2_IIS_2019_E_E_V2.pdf`
 
 ---
 
