@@ -79,7 +79,7 @@ Cada archivo de configuración debe llamarse exactamente `metadata.json`.
   "properSpelling": "Física 1",
   "courseCode": "FI1101",
   "creditAmount": 3,
-  "EsCatedrado": true
+  "isCoordinated": true
 }
 ```
 
@@ -87,7 +87,7 @@ Cada archivo de configuración debe llamarse exactamente `metadata.json`.
   * `properSpelling`: Nombre oficial de la materia para mostrar en la interfaz.
   * `courseCode`: Código oficial del curso (ej. `"FI1101"`).
   * `creditAmount`: Número entero que indica la cantidad de créditos de la materia.
-  * `EsCatedrado`: Valor booleano (`true`/`false`). 
+  * `isCoordinated`: Valor booleano (`true`/`false`). 
     * Si es `true`, la materia es de cátedra y los PDFs se guardan directamente en la carpeta de la materia.
     * Si es `false`, la materia no es de cátedra y los PDFs se deben organizar en subcarpetas por profesor.
 
