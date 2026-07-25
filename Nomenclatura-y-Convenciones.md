@@ -79,7 +79,8 @@ Cada archivo de configuración debe llamarse exactamente `metadata.json`.
   "properSpelling": "Física 1",
   "courseCode": "FI1101",
   "creditAmount": 3,
-  "isCoordinated": true
+  "isCoordinated": true,
+  "isDefunct": false
 }
 ```
 
@@ -90,6 +91,9 @@ Cada archivo de configuración debe llamarse exactamente `metadata.json`.
   * `isCoordinated`: Valor booleano (`true`/`false`). 
     * Si es `true`, la materia es de cátedra y los PDFs se guardan directamente en la carpeta de la materia.
     * Si es `false`, la materia no es de cátedra y los PDFs se deben organizar en subcarpetas por profesor.
+  * `isDefunct`: Valor booleano (`true`/`false`). 
+    * Si es `true`, la materia ya no se puede matricular.
+    * Si es `false`, la materia todavía está disponible..
 
 ---
 
