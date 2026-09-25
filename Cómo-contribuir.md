@@ -13,36 +13,37 @@ Los exámenes y sus metadatos **no se suben a este repositorio**, sino al reposi
 
 Sigue estos pasos simplificados para realizar tu aporte:
 
-### 1. Consultar las Normas y Convenciones
-Antes de nombrar o subir cualquier archivo, es **fundamental** que revises las reglas de nomenclatura y convenciones. Esto asegura que el script generador de la web pueda procesar tus archivos correctamente.
-**[Nomenclatura y Convenciones](https://github.com/rgdan/examenes-anteriores-itcr/wiki/Nomenclatura-y-Convenciones)**
+## Cómo subir sus exámenes
 
-### 2. Hacer un Fork del Repositorio de Archivos
-Ve a [examenes-anteriores-itcr-archivos](https://github.com/rgdan/examenes-anteriores-itcr-archivos) y haz clic en el botón **Fork** (en la esquina superior derecha) para crear una copia del repositorio en tu cuenta de GitHub.
+### 1. Revise las normas de nomenclatura
+Antes de nombrar sus archivos, lea esta guía para saber cómo deben llamarse y qué datos necesita:
+[Nomenclatura y Convenciones](https://github.com/rgdan/examenes-anteriores-itcr/wiki/Nomenclatura-y-Convenciones)
 
-### 3. Clonar tu Fork
-Clona tu propio fork (reemplaza `[TU_USUARIO]` con tu nombre de usuario de GitHub) en tu máquina local:
+### 2. Haga un Fork del repositorio
+Entre a [examenes-anteriores-itcr-archivos](https://github.com/rgdan/examenes-anteriores-itcr-archivos) y haga clic en **Fork** (arriba a la derecha). Esto crea su propia copia del repositorio.
 
-```bash
-git clone https://github.com/[TU_USUARIO]/examenes-anteriores-itcr-archivos.git
-cd examenes-anteriores-itcr-archivos
-```
+### 3. Entre a la carpeta correcta en su Fork
+Dentro de su fork (no el original), navegue hasta la carpeta de la escuela y materia donde van sus PDFs. Si no existe, créela haciendo clic en **Add file → Create new file** y escribiendo `nombre-carpeta/nombre-archivo` (GitHub crea la carpeta automáticamente).
 
-### 4. Agregar los PDFs y Metadatos Localmente
-* Coloca los archivos PDF en la carpeta correspondiente según la escuela y materia.
-* Actualiza o crea el archivo de metadatos siguiendo la estructura definida en la guía de nomenclatura.
+### 4. Suba sus PDFs
+Dentro de esa carpeta:
+1. Clic en **Add file → Upload files**
+2. Arrastre sus PDFs (o selecciónelos desde su computadora)
+3. Baje hasta el final de la página y en el mensaje de commit escriba algo como:
+   `Añadir exámenes de [Nombre de Materia] - [Año]`
+4. Asegúrese de que esté marcada la opción "Commit directly to the main branch"
+5. Clic en **Commit changes**
 
-### 5. Confirmar y Subir los Cambios
-Haz commit de tus cambios y súbelos directamente a la rama principal (`main`) de tu fork:
+### 5. Actualice el archivo de metadatos
+Busque el archivo de metadatos correspondiente (según la guía del paso 1). Ábralo, haga clic en el ícono de lápiz (Edit this file), agregue la información de sus exámenes siguiendo el formato existente, y guarde con **Commit changes** (igual que en el paso anterior).
 
-```bash
-git add .
-git commit -m "Añadir exámenes de [Nombre de Materia] - [Año]"
-git push origin main
-```
+### 6. Abra el Pull Request
+Vaya a la página principal de su fork y verá un botón que dice **Contribute**. Haga clic ahí y luego en **Open pull request**. Escriba un título breve describiendo lo que agregó y confirme.
 
-### 6. Abrir un Pull Request
-Ve a la página de tu fork en GitHub y haz clic en **Contribute** -> **Open Pull Request** para proponer tus cambios al repositorio original.
+## Opción alternativa
+
+Si prefiere no hacer el proceso usted mismo, puede enviarme sus PDFs directamente por Telegram y yo me encargo de subirlos:
+[https://t.me/eeepycar](https://t.me/eeepycar)
 
 ---
 
