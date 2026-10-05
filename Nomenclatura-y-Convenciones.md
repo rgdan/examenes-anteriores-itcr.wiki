@@ -5,6 +5,37 @@ Este documento define las convenciones para carpetas, archivos PDF y metadatos (
 
 ---
 
+## Formato del Nombre del PDF
+
+El nombre de cada archivo PDF debe seguir strictly este patrón:
+
+`[TIPO][NUM]_[SEMESTRE]_[ANO]_[TIPO_DOC][EXTRA].pdf`
+
+| Segmento | Descripción | Valores posibles |
+| :--- | :--- | :--- |
+| **TIPO** | Categoría del examen | `P` (Parcial), `RP` (Reposición), `S` (Suficiencia) |
+| **NUM** | Número de parcial | `1`, `2`, `3`, etc. *(Aplica solo para tipo P)* |
+| **SEMESTRE** | Periodo académico | `IS` (I Semestre), `IIS` (II Semestre), `V` (Verano) |
+| **ANO** | Año de 4 dígitos | `2024`, `2025`, etc. |
+| **TIPO_DOC** | Naturaleza del documento | `E` (Enunciado), `S` (Solución) |
+| **EXTRA** | Parámetro opcional | `_E` (Examen Extraordinario) |
+| **EXTRA** | Parámetro opcional | `_V2`, `_V3`, etc. (Variaciones del examen) |
+
+> [!IMPORTANT]
+> - Si un archivo utiliza el código de semestre `V`, **debe** ubicarse dentro de la carpeta `verano/`.
+> - Si un archivo está ubicado dentro de `verano/`, su código de semestre en el nombre **debe ser `V`**.
+
+**Ejemplos:**
+- `exams/matematica/calculo_diferencial_e_integral/P1_IS_2026_E.pdf`
+- `exams/matematica/calculo_diferencial_e_integral/RP_IIS_2026_S.pdf`
+- `exams/fisica/fisica_1/S_IS_2026_E.pdf`
+- `exams/matematica/calculo_y_algebra_lineal/P1_IS_2026_E_E.pdf`
+- `exams/matematica/matematica_general/P2_IIS_2019_E_E_V2.pdf`
+- `exams/matematica/calculo_diferencial_e_integral/verano/P1_V_2026_E.pdf` *(Verano general)*
+- `exams/matematica/calculo_diferencial_e_integral/verano/john_doe/P1_V_2026_E.pdf` *(Verano por profesor)*
+
+---
+
 ## Estructura de Archivos
 
 Todos los archivos PDF deben organizarse estrictamente bajo una de las siguientes jerarquías:
@@ -36,37 +67,6 @@ Los nombres de las carpetas para escuelas, materias y profesores deben usar el f
 - **Materia:** `calculo_diferencial_e_integral`, `fisica_1`
 - **Profesor:** `john_doe`
 - **Carpeta reservada de verano:** `verano`
-
----
-
-## Formato del Nombre del PDF
-
-El nombre de cada archivo PDF debe seguir strictly este patrón:
-
-`[TIPO][NUM]_[SEMESTRE]_[ANO]_[TIPO_DOC][EXTRA].pdf`
-
-| Segmento | Descripción | Valores posibles |
-| :--- | :--- | :--- |
-| **TIPO** | Categoría del examen | `P` (Parcial), `RP` (Reposición), `S` (Suficiencia) |
-| **NUM** | Número de parcial | `1`, `2`, `3`, etc. *(Aplica solo para tipo P)* |
-| **SEMESTRE** | Periodo académico | `IS` (I Semestre), `IIS` (II Semestre), `V` (Verano) |
-| **ANO** | Año de 4 dígitos | `2024`, `2025`, etc. |
-| **TIPO_DOC** | Naturaleza del documento | `E` (Enunciado), `S` (Solución) |
-| **EXTRA** | Parámetro opcional | `_E` (Examen Extraordinario) |
-| **EXTRA** | Parámetro opcional | `_V2`, `_V3`, etc. (Variaciones del examen) |
-
-> [!IMPORTANT]
-> - Si un archivo utiliza el código de semestre `V`, **debe** ubicarse dentro de la carpeta `verano/`.
-> - Si un archivo está ubicado dentro de `verano/`, su código de semestre en el nombre **debe ser `V`**.
-
-**Ejemplos:**
-- `exams/matematica/calculo_diferencial_e_integral/P1_IS_2026_E.pdf`
-- `exams/matematica/calculo_diferencial_e_integral/RP_IIS_2026_S.pdf`
-- `exams/fisica/fisica_1/S_IS_2026_E.pdf`
-- `exams/matematica/calculo_y_algebra_lineal/P1_IS_2026_E_E.pdf`
-- `exams/matematica/matematica_general/P2_IIS_2019_E_E_V2.pdf`
-- `exams/matematica/calculo_diferencial_e_integral/verano/P1_V_2026_E.pdf` *(Verano general)*
-- `exams/matematica/calculo_diferencial_e_integral/verano/john_doe/P1_V_2026_E.pdf` *(Verano por profesor)*
 
 ---
 
