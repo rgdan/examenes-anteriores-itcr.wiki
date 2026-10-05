@@ -1,7 +1,8 @@
 # Convenciones de Nomenclatura y Estructura
 
 Este documento define las convenciones para carpetas, archivos PDF y metadatos (`metadata.json`) dentro del repositorio de archivos:
-- https://github.com/rgdan/examenes-anteriores-itcr-archivos
+- **Repositorio de archivos:** https://github.com/rgdan/examenes-anteriores-itcr-archivos
+- **Herramienta de organización:** [examenes-anteriores-itcr-organizador](https://github.com/rgdan/examenes-anteriores-itcr-organizador)
 
 ---
 
