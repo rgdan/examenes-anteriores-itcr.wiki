@@ -95,17 +95,19 @@ Cada archivo de configuración debe llamarse exactamente `metadata.json`.
 
 ```json
 {
-  "properSpelling": "Física 1",
-  "courseCode": "FI1101",
-  "creditAmount": 3,
+  "properSpelling": "Álgebra Lineal para Computación",
+  "courseCode": "MA2405",
+  "successorCourseCode": "MA1103",
+  "creditAmount": 4,
   "isCoordinated": true,
-  "isDefunct": false
+  "isDefunct": true
 }
 ```
 
 * **Campos:**
   * `properSpelling`: Nombre oficial de la materia para mostrar en la interfaz.
-  * `courseCode`: Código oficial del curso (ej. `"FI1101"`).
+  * `courseCode`: Código del curso (ej. `"FI1101"`).
+  * `successorCourseCode`: Código del curso sucesor, en caso de existir.
   * `creditAmount`: Número entero que indica la cantidad de créditos de la materia.
   * `isCoordinated`: Valor booleano (`true`/`false`). 
     * Si es `true`, la materia es de cátedra y los PDFs de semestres regulares (`IS`/`IIS`) se guardan directamente en la carpeta de la materia.
